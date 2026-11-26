@@ -1,4 +1,15 @@
-# 15-Channel High-Speed PID Line Follower (STM32 Blue Pill)
+## Credits & Acknowledgments
+
+| Role | Creator | Profile |
+| :--- | :--- | :--- |
+| **Original Schematic Design** | **Dishan Dey** | [<img src="https://github.com/<DISHAN_USERNAME>.png" width="48" height="48" alt="Dishan Dey" /><br>@<DISHAN_USERNAME>]((https://github.com/DishanDey04/DishanDey04)) |
+
+/*
+ * 15-Channel High-Speed PID Line Follower (STM32F103C6 Blue Pill)
+ *
+ * CREDITS:
+ *  - Original Schematic & Hardware Design : Dishan Dey [(<PROFILE_URL>)(https://github.com/DishanDey04)]
+ *  - Firmware & High-Speed PID Control    : Sahil Akhtar# 15-Channel High-Speed PID Line Follower (STM32 Blue Pill)
 
 A competition-grade, high-speed PID line-following robot built on the **STM32F103C6 Blue Pill** (`72 MHz` ARM Cortex-M3), featuring a **15-channel TCRT5000 IR sensor array**, a **CD74HC4067 analog multiplexer**, and a **DRV8833 dual H-bridge motor driver** integrated onto a **single zero-jumper PCB**.
 
